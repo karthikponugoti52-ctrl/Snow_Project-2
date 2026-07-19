@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:5757c103-0afa-469b-890c-93113f019e2e",
+  "metadata": {
+    "timestamp": "2026-07-06T18:01:29.658Z",
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "sdk-build-plugins",
+          "group": "@servicenow",
+          "version": "4.8.1",
+          "author": "ServiceNow"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "incident-feedback",
+      "version": "0.0.1",
+      "bom-ref": "pkg:servicenow/incident-feedback@0.0.1?sys_scope_id=730c835f52074baeb9343e9f6eabba6f",
+      "licenses": [
+        {
+          "license": {
+            "name": "UNLICENSED"
+          }
+        }
+      ],
+      "purl": "pkg:servicenow/incident-feedback@0.0.1?sys_scope_id=730c835f52074baeb9343e9f6eabba6f"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:servicenow/incident-feedback@0.0.1?sys_scope_id=730c835f52074baeb9343e9f6eabba6f"
+    }
+  ]
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_2117055_feedback/incident-feedback/0.0.1/bom.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-06 18:02:13</sys_created_on>
+        <sys_id>fca5ade54c924a2fa42b4339baac0cce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2117055_feedback/incident-feedback/0.0.1/bom.json</sys_name>
+        <sys_package display_value="Incident Feedback" source="x_2117055_feedback">730c835f52074baeb9343e9f6eabba6f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Incident Feedback">730c835f52074baeb9343e9f6eabba6f</sys_scope>
+        <sys_update_name>sys_module_fca5ade54c924a2fa42b4339baac0cce</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-06 18:02:13</sys_updated_on>
+    </sys_module>
+</record_update>

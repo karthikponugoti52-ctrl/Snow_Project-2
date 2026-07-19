@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_style">
+    <sys_ui_style action="INSERT_OR_UPDATE">
+        <alt/>
+        <element>incident</element>
+        <name>x_2117055_feedback_incident_feedback</name>
+        <style>background-color: red;</style>
+        <sys_class_name>sys_ui_style</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-07 17:38:42</sys_created_on>
+        <sys_id>9422f27347bdc3503fc8270e316d43ba</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>x_2117055_feedback_incident_feedback</sys_name>
+        <sys_package display_value="Incident Feedback" source="x_2117055_feedback">730c835f52074baeb9343e9f6eabba6f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Incident Feedback">730c835f52074baeb9343e9f6eabba6f</sys_scope>
+        <sys_update_name>sys_ui_style_9422f27347bdc3503fc8270e316d43ba</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-11 14:09:18</sys_updated_on>
+        <themed_style/>
+        <value>current.priority == '2'</value>
+    </sys_ui_style>
+    <sys_translated_text action="delete_multiple" query="documentkey=9422f27347bdc3503fc8270e316d43ba"/>
+</record_update>

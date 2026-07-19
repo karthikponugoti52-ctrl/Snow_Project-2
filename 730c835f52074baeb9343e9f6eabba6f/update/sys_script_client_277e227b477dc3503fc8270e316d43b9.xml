@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>Change the background color of Short Description to red when Priority = "Too High" (value = 2)</description>
+        <field>priority</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Change the background color of Short Des</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (newValue === '2') {
+	var el = g_form.getControl('short_description');
+	el.style.backgroundColor='red';
+   }
+   //Type appropriate comment here, and begin script below
+   
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-07 17:26:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>277e227b477dc3503fc8270e316d43b9</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Change the background color of Short Des</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Incident Feedback" source="x_2117055_feedback">730c835f52074baeb9343e9f6eabba6f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Incident Feedback">730c835f52074baeb9343e9f6eabba6f</sys_scope>
+        <sys_update_name>sys_script_client_277e227b477dc3503fc8270e316d43b9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-07 17:33:08</sys_updated_on>
+        <table>incident</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="882e696b47b543503fc8270e316d438a" label="Incident Feedback" max_length="40" name="x_2117055_feedback_incident_feedback" type="collection">
+        <element label="Comments" max_length="500" name="comments" type="string"/>
+        <element label="Incident" mandatory="true" max_length="32" name="incident" reference="incident" type="reference"/>
+        <element label="Rating" mandatory="true" max_length="40" name="rating" type="integer"/>
+        <element label="Submitted by" max_length="32" name="submitted_by" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="incident"/>
+        </index>
+        <index name="index2">
+            <element name="submitted_by"/>
+        </index>
+    </element>
+</database>
